@@ -1,0 +1,6 @@
+{
+  "name": "Emergencia Cognitiva TDAH",
+  "description": "Captura de memoria de trabajo y control de sobrecarga cognitiva para personas con TDAH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
